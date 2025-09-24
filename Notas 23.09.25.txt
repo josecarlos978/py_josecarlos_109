@@ -1,3 +1,32 @@
 COMANDOS BASICOS 
 
-git init  -> para inicializar el proyecto con un sistema de control de versiones
+git init  -> para inicializar el proyecto con un sistema de control de versiones puede ser en el power shell de VSC o desde la carpeta seleccionada con boton derecho seleccionamos Open Git Bash Here
+
+git status ::> para ver el estado de los archivos (el comando q mas se utiliza)
+
+git add . ::> comando para agregar al sistema de versiones
+
+git commit -m "version1" ::> Creando una version
+===================================================
+CONFIGURACION DE LA CUENTA DE GITHUB EN LA TERMINAL
+
+git config --global user.email "josecarlos789@gmail.com"
+git config --global user.name  "Jose"
+===================================================
+
+git branch -M main ::> cambia de master a main
+git remote add origin https://github.com/josecarlos978/py_josecarlos_109.git
+git push -u origin main ::> para empujar al repositorio remoto
+
+
+
+
+
+
+
+
+
+
+
+
+
